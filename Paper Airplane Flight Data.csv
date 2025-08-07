@@ -1,0 +1,16 @@
+﻿Id,Start time,Completion time,Email,Name,Plane ID,Pilot Name,Release Hand,Flight Path Type,Paper Clip Placement,First Impact,Time to First Impact (seconds),Straight Line Distance to First Impact (ft)
+1,7/3/2025 13:38,7/3/2025 13:39,spounds@stjude.org,Stanley Pounds,SP_TAMU_00,Stan Pounds,Left,Spiral,None;,Floor,25.3,314
+2,8/6/2025 14:52,8/6/2025 14:53,nmakonne@stjude.org,Nobel Makonnen,B01,Nobel Makonnen,Right,Curve,None;,Wall,0.5,120.5
+3,8/6/2025 14:53,8/6/2025 14:53,nmakonne@stjude.org,Nobel Makonnen,B02,Nobel Makonnen,Right,Curve,None;,Wall,0.5,120.7
+4,8/6/2025 14:52,8/6/2025 14:54,akaur40@stjude.org,Abby Kaur,AK1,Abby,Right,Curve,Tip;,Floor,,10.07218
+5,8/6/2025 14:54,8/6/2025 14:54,akaur40@stjude.org,Abby Kaur,AK1,Abby,Right,Curve,Wings;,Ceiling,,13.13976
+6,8/6/2025 14:54,8/6/2025 14:54,akaur40@stjude.org,Abby Kaur,AK1,Abby,Right,Curve,Wings;,Ceiling,,11.77822
+7,8/6/2025 14:54,8/6/2025 14:55,nmakonne@stjude.org,Nobel Makonnen,B03,Nobel Makonnen,Right,Curve,None;,Wall,0.5,109.5
+8,8/6/2025 14:54,8/6/2025 14:55,akaur40@stjude.org,Abby Kaur,JW,Jewel,Right,Curve,None;,Floor,,18.63517
+9,8/6/2025 14:55,8/6/2025 14:56,akaur40@stjude.org,Abby Kaur,JW,jewel,Right,Curve,None;,Floor,,25.65617
+10,8/6/2025 14:52,8/6/2025 14:56,lmuir@stjude.org,Liane Muir,SMiLe,Medha,Right,Straight,None;,Floor,Estimated — 1 sec,24.87
+11,8/6/2025 14:56,8/6/2025 14:56,akaur40@stjude.org,Abby Kaur,JW,jewel,Right,Curve,None;,Floor,,22.2769
+12,8/6/2025 14:56,8/6/2025 14:57,akaur40@stjude.org,Abby Kaur,JW,Jewel,Right,,Wings;,Wall,,8.923776
+13,8/6/2025 14:57,8/6/2025 14:58,nmodi@stjude.org,Naamna Modi,D1,Naamna Modi,Right,Curve,None;,Floor,N/A,"12.17, 23, 17.75"
+14,8/6/2025 14:58,8/6/2025 14:59,nmodi@stjude.org,Naamna Modi,D2,Naamna Modi,Right,Curve,None,Floor,N/A,"8.96, 12.71, 23.42"
+15,8/6/2025 15:00,8/6/2025 15:01,nmodi@stjude.org,Naamna Modi,D3,Naamna Modi,Right,Curve,None,Floor,N/A,"10.92, 10.5, 16.71"

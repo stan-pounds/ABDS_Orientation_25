@@ -1,0 +1,8 @@
+﻿Id,Start time,Completion time,Email,Name,Plane ID,Length (cm),Width (cm),Design Type
+1,7/3/2025 13:15,7/3/2025 13:15,spounds@stjude.org,Stanley Pounds,SP_TAMU_00,250,55,Dart
+2,8/6/2025 14:31,8/6/2025 14:32,akaur40@stjude.org,Abby Kaur,AK1,18.2,12.5,Buzz
+3,8/6/2025 14:33,8/6/2025 14:33,akaur40@stjude.org,Abby Kaur,JW,28.4,11,Dart
+4,8/6/2025 14:35,8/6/2025 14:36,nmakonne@stjude.org,Nobel Makonnen,B01,13,11.5,Buzz
+5,8/6/2025 14:36,8/6/2025 14:36,nmakonne@stjude.org,Nobel Makonnen,B02,13.2cm,12.5,Buzz
+6,8/6/2025 14:36,8/6/2025 14:37,nmakonne@stjude.org,Nobel Makonnen,B03,14,14.08,Buzz
+7,8/6/2025 14:32,8/6/2025 14:49,lmuir@stjude.org,Liane Muir,SMiLe,27.9,12.6,Dart
