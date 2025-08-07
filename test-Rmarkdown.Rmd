@@ -1,0 +1,61 @@
+---
+title: "Paper Airplane Orientation Exercise"
+author: "Stan Pounds"
+date: "2025-08-07"
+output:
+  word_document: default
+  html_document: default
+  pdf_document: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Airplane Activity
+
+Students were assigned to three teams
+
+* **West**: Abby and Jewel
+* **North**: Nobel and Naamna
+* **East**: Shreeyasha, Medha, and Liane
+
+Each team folded planes of one of two designs (**Which ones**), using one of three types of paper (**which ones**), and including paper clips or not.  Students entered data with characteristics of their planes.  Later, students flew their planes in the ARC basement hallway and measured the distance flown down that hallway.
+
+## Data Sets
+
+```{r}
+
+
+github.path="https://github.com/stan-pounds/ABDS_Orientation_25/raw/refs/heads/main/"
+
+planes.file="Paper Airplane Characteristics.xlsx"
+planes.path=paste0(github.path,planes.file)
+
+
+my.dir=getwd()
+planes.local=paste0(my.dir,"/",planes.file)
+
+download.file(planes.file,planes.local)
+
+planes.file="Paper Airplane Characteristics.xls x"
+
+```
+
+This is an R Markdown document. Markdown is a simple formatting syntax for authoring HTML, PDF, and MS Word documents. For more details on using R Markdown see <http://rmarkdown.rstudio.com>.
+
+When you click the **Knit** button a document will be generated that includes both content as well as the output of any embedded R code chunks within the document. You can embed an R code chunk like this:
+
+```{r cars}
+summary(cars)
+```
+
+## Including Plots
+
+You can also embed plots, for example:
+
+```{r pressure, echo=FALSE}
+plot(pressure)
+```
+
+Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
