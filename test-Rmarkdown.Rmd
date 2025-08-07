@@ -29,16 +29,13 @@ Each team folded planes of one of two designs (**Which ones**), using one of thr
 
 github.path="https://github.com/stan-pounds/ABDS_Orientation_25/raw/refs/heads/main/"
 
-planes.file="Paper Airplane Characteristics.xlsx"
+planes.file="PaperAirplaneCharacteristics.csv"
 planes.path=paste0(github.path,planes.file)
+planes.data=read.csv(planes.path)
 
-
-my.dir=getwd()
-planes.local=paste0(my.dir,"/",planes.file)
-
-download.file(planes.file,planes.local)
-
-planes.file="Paper Airplane Characteristics.xls x"
+flight.file="PaperAirplaneFlightData.csv"
+flight.path=paste0(gibhub.path,flight.file)
+flight.data=read.csv(flight.path)
 
 ```
 
