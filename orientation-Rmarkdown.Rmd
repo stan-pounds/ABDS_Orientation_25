@@ -1,0 +1,97 @@
+---
+title: "Paper Airplane Orientation Exercise"
+author: "Stan Pounds"
+date: "2025-08-07"
+output:
+  word_document: default
+  html_document: default
+  pdf_document: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## Airplane Activity
+
+Students were assigned to three teams
+
+* **West**: Abby and Jewel
+* **North**: Nobel and Naamna
+* **East**: Shreeyasha, Medha, and Liane
+
+Each team folded planes of one of two designs (Buzz and Dart), using one of three types of paper (cardstock, construction paper, printer paper), and including paper clips or not.  Students entered data with characteristics of their planes.  Later, students flew their planes in the ARC basement hallway and measured the distance flown down that hallway.
+
+## Data Sets
+
+```{r}
+
+
+github.path="https://github.com/stan-pounds/ABDS_Orientation_25/raw/refs/heads/main/"
+
+planes.file="PaperAirplaneCharacteristics.csv"
+planes.path=paste0(github.path,planes.file)
+planes.data=read.csv(planes.path)
+
+flight.file="PaperAirplaneFlightData.csv"
+flight.path=paste0(github.path,flight.file)
+flight.data=read.csv(flight.path)
+
+```
+
+## Merge the Data
+
+Here we combine the data
+
+```{r}
+comb.data=merge(planes.data,
+                flight.data,
+                by="Plane.ID")
+```
+
+Then we visually checked the data and noted some data were missing from the merge.  Now, we examine what was missing.
+
+
+```{r}
+setdiff(flight.data$Plane.ID,
+        comb.data$Plane.ID)
+setdiff(planes.data$Plane.ID,
+        flight.data$Plane.ID)
+setdiff(flight.data$Plane.ID,
+        planes.data$Plane.ID)
+```
+We learned there were planes D1, D2, and D3 that participated in the flights but their characteristics were not captured in our data base.
+
+## What characteristics are best
+
+```{r}
+# Add units to the data
+comb.data$dist.units="NA"
+
+AK.JW=comb.data$Plane.ID%in%c("AK1","JW") # Team West: Abby & Jewel
+NM.NM=comb.data$Plane.ID%in%c("B01","B02","B03") # Team North: Nobel and Naamna
+LM.ST.MV=comb.data$Plane.ID%in%c("SMiLe")
+
+# Check to see each plane is in at least one category (except the SP plane)
+AK.JW|NM.NM|LM.ST.MV
+
+# Add the units column
+comb.data$dist.units[AK.JW]="feet"
+comb.data$dist.units[NM.NM]="inches"
+comb.data$dist.units[LM.ST.MV]="feet"
+
+# convert inches to feet
+comb.data$Flight.Distance=comb.data$Straight.Line.Distance.to.First.Impact..ft.
+comb.data$Flight.Distance=as.numeric(comb.data$Flight.Distance)
+comb.data$Flight.Distance[NM.NM]=comb.data$Flight.Distance[NM.NM]/12
+
+# Remove the falsified outlier
+outlier=comb.data$Flight.Distance>100
+comb.data=comb.data[!outlier,]
+
+# make a boxplot
+boxplot(Flight.Distance~Design.Type,data=comb.data)
+
+
+```
+Based on our recorded data and recollection of unrecorded flights, we believe the paper airplane that flies the furthest is the dart design on copy paper.  The boxplot shows dart was best.  Team North flew with copy paper and won the contest.
